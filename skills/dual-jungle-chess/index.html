@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>双猫斗兽棋 · Dual-Cat Jungle Chess</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="dj-app" class="dj-app">
+      <header class="dj-top">
+        <div class="dj-brand">
+          <span class="dj-brand-mark" aria-hidden="true">🐾</span>
+          <h1 class="dj-brand-title">双猫斗兽棋</h1>
+          <span class="dj-brand-code">DUAL-JUNGLE</span>
+        </div>
+        <div class="dj-top-right">
+          <span id="dj-mode-pill" class="dj-pill is-solo">单人练爪</span>
+          <span id="dj-record" class="dj-record" title="本地战绩（仅存于本机隔离存储）">胜 0 · 负 0 · 和 0</span>
+          <button id="dj-sound" class="dj-ghost" type="button" aria-pressed="true" title="音效开关">🔊</button>
+          <button id="dj-help" class="dj-ghost" type="button" title="规则与权限说明">?</button>
+        </div>
+      </header>
+
+      <section id="dj-seat-peer" class="dj-seat is-peer">
+        <span class="dj-avatar-wrap">
+          <img id="dj-peer-avatar" class="dj-avatar" alt="" hidden />
+          <span id="dj-peer-fallback" class="dj-avatar-fallback" aria-hidden="true">🐾</span>
+        </span>
+        <span class="dj-seat-text">
+          <strong id="dj-peer-name">对手席位</strong>
+          <small id="dj-peer-note">邀请好友联机，或先和猫 AI 练爪</small>
+        </span>
+        <button id="dj-friend" class="dj-chip" type="button" hidden>加好友</button>
+        <span id="dj-peer-taken" class="dj-taken" aria-label="对手吃掉的兽"></span>
+        <span id="dj-peer-turn" class="dj-turn" aria-hidden="true"></span>
+      </section>
+
+      <div id="dj-stage" class="dj-stage">
+        <canvas id="dj-board" class="dj-canvas" aria-label="斗兽棋棋盘"></canvas>
+        <canvas id="dj-paw" class="dj-paw" aria-hidden="true"></canvas>
+        <div id="dj-toast" class="dj-toast" role="status" hidden></div>
+        <div id="dj-wait" class="dj-wait" hidden><span class="dj-wait-dot"></span><span id="dj-wait-text">等待对手落爪…</span></div>
+      </div>
+
+      <section id="dj-seat-self" class="dj-seat is-self">
+        <span class="dj-avatar-wrap">
+          <img id="dj-self-avatar" class="dj-avatar" alt="" hidden />
+          <span id="dj-self-fallback" class="dj-avatar-fallback" aria-hidden="true">🐾</span>
+        </span>
+        <span class="dj-seat-text">
+          <strong id="dj-self-name">本喵</strong>
+          <small id="dj-self-note">执爪 · 先手</small>
+        </span>
+        <span id="dj-self-taken" class="dj-taken" aria-label="我方吃掉的兽"></span>
+        <span id="dj-self-turn" class="dj-turn" aria-hidden="true"></span>
+      </section>
+
+      <footer class="dj-foot">
+        <div id="dj-emotes" class="dj-emotes">
+          <button class="dj-emote" type="button" data-emote="hi">👋<span>问好</span></button>
+          <button class="dj-emote" type="button" data-emote="think">🤔<span>想想</span></button>
+          <button class="dj-emote" type="button" data-emote="nice">✨<span>好棋</span></button>
+          <button class="dj-emote" type="button" data-emote="gg">🐾<span>承让</span></button>
+        </div>
+        <div class="dj-actions">
+          <button id="dj-invite" class="dj-btn dj-btn-primary" type="button">🎮 邀请好友</button>
+          <button id="dj-undo" class="dj-btn" type="button" title="悔棋（联机需对方同意）">↩ 悔棋</button>
+          <button id="dj-again" class="dj-btn" type="button" title="再来一局">🔄 再来</button>
+          <button id="dj-resign" class="dj-btn dj-btn-danger" type="button" title="认输">🏳</button>
+        </div>
+      </footer>
+
+      <div id="dj-ask" class="dj-layer" hidden>
+        <div class="dj-card" role="dialog" aria-modal="true">
+          <h2 id="dj-ask-title">提示</h2>
+          <p id="dj-ask-text"></p>
+          <div class="dj-card-actions">
+            <button id="dj-ask-cancel" class="dj-btn" type="button">取消</button>
+            <button id="dj-ask-ok" class="dj-btn dj-btn-primary" type="button">确定</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="dj-result" class="dj-layer" hidden>
+        <div class="dj-card is-result" role="dialog" aria-modal="true">
+          <span id="dj-result-icon" class="dj-result-icon">🏆</span>
+          <h2 id="dj-result-title">你赢了！</h2>
+          <p id="dj-result-text"></p>
+          <div class="dj-card-actions">
+            <button id="dj-result-close" class="dj-btn" type="button">看看棋盘</button>
+            <button id="dj-result-again" class="dj-btn dj-btn-primary" type="button">再来一局</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="dj-sheet" class="dj-layer is-sheet" hidden>
+        <div class="dj-card dj-sheet-card" role="dialog" aria-modal="true">
+          <div class="dj-sheet-head">
+            <h2>斗兽棋规则 · 权限说明</h2>
+            <button id="dj-sheet-close" class="dj-ghost" type="button" aria-label="关闭">✕</button>
+          </div>
+          <div class="dj-sheet-body">
+            <h3>目标</h3>
+            <p>先让任意一只兽踏进对方<strong>兽穴</strong>者获胜；对方全灭或无子可动也判负。</p>
+            <h3>兽力阶梯</h3>
+            <p class="dj-ladder">
+              <span>象</span><b>›</b><span>狮</span><b>›</b><span>虎</span><b>›</b><span>豹</span><b>›</b><span>狼</span><b>›</b><span>狗</span><b>›</b><span>猫</span><b>›</b><span>鼠</span>
+            </p>
+            <p>大吃小，同归于尽的只有鼠对鼠。<strong>鼠可食象，象不食鼠</strong>。</p>
+            <h3>水域</h3>
+            <p>只有<strong>鼠</strong>能下水。水中与岸上不能互吃；两鼠同在水中可以互吃。鼠在岸边时，象吃不到水里的它。</p>
+            <h3>跳河</h3>
+            <p><strong>狮、虎</strong>可横向或纵向跃过整片水域，落点为水对岸第一格；若水中有任意一只鼠挡路，则跳不过去。</p>
+            <h3>陷阱</h3>
+            <p>踩在<strong>对方陷阱</strong>上的兽战力归零，会被任意敌兽吃掉；踩陷阱的兽也吃不动别人。</p>
+            <h3>和棋</h3>
+            <p>同一局面出现三次，或连续 60 回合无吃子，自动判和，避免无解死循环。</p>
+            <h3>联机与隐私</h3>
+            <ul>
+              <li><code>visit.coop</code>：经 KuroCat 宿主安全中继收发落子、表情短标识与同步包。</li>
+              <li><code>pet.meta</code>：读取你与对手的真实猫头像 / 猫爪贴图，用于落爪动画。</li>
+              <li><code>pet.react</code>：胜负时让桌面上的猫欢呼或眯眼。</li>
+              <li><code>storage.local</code>：仅在本地隔离存储记战绩与音效开关，可随时在下方「清空战绩」归零。</li>
+              <li>全过程<strong>零外网直连、零自由文本、零按键记录</strong>；陌生人房只传结构化数字与短英文枚举。</li>
+            </ul>
+          </div>
+          <div class="dj-card-actions">
+            <button id="dj-clear" class="dj-btn" type="button" title="只清空本机战绩，不影响对局">清空战绩</button>
+            <button id="dj-sheet-ok" class="dj-btn dj-btn-primary" type="button">知道了</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./jungle-rules.js"></script>
+    <script src="./skill.js"></script>
+  </body>
+</html>

@@ -13,10 +13,12 @@
 3. **零按键内容记录**：统计类技能只能读取 Rust 内核脱敏后的每小时数字聚合，**绝不接触任何按键字符、密码框或窗口标题**。
 4. **SHA-256 强校验 + 多源加速**：客户端安装技能码（如 `KCS-DAILY-STATS`）时自动按 `kurocat.org → 腾讯云 CNB 国内镜像 → GitHub Raw` 容灾拉取，并校验 `registry.json` 中的 SHA-256 哈希。
 
-## 已收录技能（共 61 款）
+## 已收录技能（共 63 款）
 
 | 技能 | 技能码 | 版本 / API | 说明 | 作者 | 源码 |
 | --- | --- | --- | --- | --- | --- |
+| ❄️ 雪境双猫·雪人保卫战 (`snowman-guard`) | `KCS-SNOWMAN-GUARD` | v1.0.0 · API v3 | 社区 小曲共创：雪原双猫雪仗三局两胜，双方阵地各站三只雪人，真实猫爪蓄力抛雪球砸耐久、裂痕塌陷、支持盲盒直匹与雪境 AI 陪练 | 小曲 | [skills/snowman-guard](skills/snowman-guard) |
+| 🦁 双猫斗兽棋 (`dual-jungle-chess`) | `KCS-DUAL-JUNGLE` | v1.0.0 · API v3 | 社区 百里共创：经典 7×9 河流斗兽棋（鼠克象、鼠游泳、狮虎跳河、陷阱与兽穴），双方真实猫爪落子、支持悔棋换先、盲盒直匹与单人 AI | 百里 | [skills/dual-jungle-chess](skills/dual-jungle-chess) |
 | ⚫ 双猫五子棋 (`dual-gomoku`) | `KCS-DUAL-GOMOKU` | v1.0.5 · API v3 | 社区 @YuanXia119 共创：15 路木纹棋盘、双方真实 2D/3D 头像与手臂 1:1 落子、支持盲盒直匹与对方一键代装 | YuanXia119 | [skills/dual-gomoku](skills/dual-gomoku) |
 | 🎨 双猫你画我猜 (`dual-sketch`) | `KCS-DUAL-SKETCH` | v2.0.2 · API v3 | 社区 @lvboy1 & 阿洋共创：3 回合双猫画册，词库 180 词 12 选 1 + 好友自由画双模式一键切换，真猫爪握笔同步、支持盲盒直匹与单人 24 幅简笔画 | lvboy & 阿洋 | [skills/dual-sketch](skills/dual-sketch) |
 | 🎱 双猫黑八 (`dual-billiards`) | `KCS-DUAL-BILLIARDS` | v1.0.2 · API v3 | 社区 又一冬共创：3D 可爱动漫风球房、鼠标悬停瞄准 + 拉杆蓄力、真猫爪握杆、实录台球音效、完整黑八规则、盲盒直匹与单人 AI | 又一冬 | [skills/dual-billiards](skills/dual-billiards) |

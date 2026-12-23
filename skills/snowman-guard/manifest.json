@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "snowman-guard",
+  "code": "KCS-SNOWMAN-GUARD",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "minClientVersion": "5.2.7",
+  "author": "小曲",
+  "license": "MIT",
+  "official": false,
+  "featured": false,
+  "category": "coop",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "offlineOnly": false,
+  "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+  ],
+  "window": {
+    "mode": "panel",
+    "width": 700,
+    "height": 640,
+    "resizable": true,
+    "minWidth": 520,
+    "minHeight": 540
+  },
+  "name": {
+    "zh-CN": "雪境双猫·雪人保卫战",
+    "zh-TW": "雪境雙貓·雪人保衛戰",
+    "en-US": "Snowfield Snowman Guard",
+    "ja-JP": "雪原ねこ雪だるま防衛戦",
+    "ko-KR": "설원 고양이 눈사람 수비대",
+    "es-ES": "Guardia del Muñeco de Nieve",
+    "pt-BR": "Guarda do Boneco de Neve",
+    "ru-RU": "Снежный страж-снеговик",
+    "de-DE": "Schneemann-Wache im Schneefeld"
+  },
+  "tagline": {
+    "zh-CN": "雪境双猫雪仗：双方阵地各站三个雪人，蓄力一球砸掉 14%–30% 耐久，把对面三个雪人全砸塌才赢下这一局",
+    "zh-TW": "雪境雙貓雪仗：雙方陣地各站三個雪人，蓄力一球砸掉 14%–30% 耐久，把對面三個雪人全砸塌才贏下這一局",
+    "en-US": "Snowfield duel: three snowmen guard each camp — charge a snowball for 14–30% durability a hit and flatten all three to take the round",
+    "ja-JP": "雪原の雪合戦：両陣地に三体ずつの雪だるま。ため投げ1発で 14%〜30% の耐久を削り、三体すべて崩せばその局の勝ち",
+    "ko-KR": "설원 눈싸움: 양 진영에 눈사람 세 개. 힘을 모아 한 방에 14~30% 내구도를 깎고 셋을 모두 무너뜨리면 그 판 승리",
+    "es-ES": "Duelo nevado: tres muñecos por campamento; carga el tiro, quita 14–30% por impacto y derriba los tres para ganar la ronda",
+    "pt-BR": "Duelo na neve: três bonecos por lado; carregue o arremesso, tire 14–30% por acerto e derrube os três para vencer a rodada",
+    "ru-RU": "Снежная дуэль: по три снеговика на сторону — заряжайте бросок, снимайте 14–30% за попадание и снесите всех трёх, чтобы взять раунд",
+    "de-DE": "Schneefeld-Duell: je drei Schneemänner pro Seite — Wurf aufladen, 14–30% pro Treffer, alle drei umlegen und die Runde gehört dir"
+  },
+  "description": {
+    "zh-CN": "一款完全跑在 KuroCat 本地沙箱里的双猫联机雪仗小游戏。左右两方阵地各并排站着三个雪人，按住画面蓄力后松开即可掷出雪球，力度同时决定射程与伤害：一颗雪球能砸掉被砸中那只雪人 14%–30% 的耐久，弹道实时抛物线与落点预演。每只雪人头顶各有一条耐久百分比条，被砸中的雪人晃一下、掉雪屑、整体缩水并爬出裂痕，耐久越低越明显，耐久归零就整只塌成一堆雪；把对面三个雪人全砸塌才赢下本局，三局两胜。雪人直接使用双方真实 2D/3D 头像，投掷手使用真实猫爪手臂贴图，命中与获胜时桌面小猫会欢呼、飘雪与音效同步。串门房间中可一键邀请好友（未安装自动弹出安全校验一键安装卡），双端仅同步投掷参数、命中的是哪只雪人及其绝对耐久百分比等结构化数字，陌生人房零自由文本；不在串门时自动进入单人练手，由 AI 对手自己挑目标还击。",
+    "zh-TW": "一款完全跑在 KuroCat 本機沙箱裡的雙貓連線雪仗小遊戲。左右兩方陣地各並排站著三個雪人，按住畫面蓄力後放開即可擲出雪球，力度同時決定射程與傷害：一顆雪球能砸掉被砸中那隻雪人 14%–30% 的耐久，彈道即時拋物線與落點預演。每隻雪人頭頂各有一條耐久百分比條，被砸中的雪人會晃一下、掉雪屑、整體縮水並爬出裂痕，耐久越低越明顯，耐久歸零就整隻塌成一堆雪；把對面三個雪人全砸塌才贏下本局，三局兩勝。雪人直接使用雙方真實 2D/3D 頭像，投擲手使用真實貓爪手臂貼圖，命中與獲勝時桌面小貓會歡呼、飄雪與音效同步。串門房間中可一鍵邀請好友（未安裝自動彈出安全校驗一鍵安裝卡），雙端僅同步投擲參數、命中哪隻雪人及其絕對耐久百分比等結構化數字，陌生人房零自由文字；不在串門時自動進入單人練手。",
+    "en-US": "A two-cat snowball duel that runs entirely inside the KuroCat local sandbox. Three snowmen stand guard in each camp: hold to charge, release to lob a snowball, and the charge decides both range and damage — one ball takes 14–30% of the durability of whichever snowman it hits, with a live parabola and landing preview. Every snowman carries its own durability bar, and each hit makes it wobble, shed snow, shrink and crack, collapsing into a heap of snow at 0%. Flatten all three rival snowmen to win the round, best of three. The snowmen wear your real 2D/3D cat portraits, the throwing arm uses the real paw sprite, and hits and wins trigger desktop cheer reactions, snowfall and synthesized audio. Invite your visiting friend in one click (with an automatic one-click, safety-checked install card if they lack the skill). Only structured numbers — throw vectors plus which snowman was hit and its absolute durability — travel through the host relay, with zero free text in stranger rooms, and an AI sparring opponent picks its own targets whenever you are not in a Visit room.",
+    "ja-JP": "KuroCat のローカルサンドボックス内だけで動く、ふた猫の雪合戦ゲームです。左右それぞれの陣地に三体ずつ雪だるまが並び、画面を長押しして力をため、離すと雪玉が放物線を描いて飛びます。ため具合は飛距離とダメージの両方を決め、当たった雪だるま1体の耐久を 14%〜30% 削ります。雪だるまは各自の頭上に耐久パーセントバーを持ち、当たると揺れて雪を散らし、少し縮んでひびが入り、0% になると雪の山に崩れます。相手の三体をすべて崩せばその局の勝ち、2本先取で勝利。雪だるまには双方の実際の2D/3D猫アバター、投げる腕には実際の肉球スプライトを使用し、命中時と勝利時はデスクトップの猫が喜び、雪と効果音が同期します。串門ルームではワンクリック招待が可能（未インストールなら安全確認付きの一括インストールカードを表示）。同期するのは投擲ベクトル、当たった雪だるまの番号とその絶対耐久といった構造化数値のみで、見知らぬ相手の部屋では自由テキストを一切送りません。",
+    "ko-KR": "KuroCat 로컬 샌드박스 안에서만 동작하는 두 고양이 눈싸움 게임입니다. 좌우 진영에 눈사람이 세 개씩 늘어서 있고, 화면을 길게 눌러 힘을 모은 뒤 놓으면 눈덩이가 포물선을 그리며 날아갑니다. 힘은 사거리와 피해량을 함께 결정하며, 맞은 눈사람 하나의 내구도를 14~30% 깎습니다. 눈사람마다 머리 위에 내구도 퍼센트 바가 있고, 맞으면 흔들리며 눈가루가 떨어지고 조금 작아지며 금이 가다가 0%가 되면 눈더미로 무너집니다. 상대의 세 눈사람을 모두 무너뜨려야 그 판 승리, 3판 2선승제입니다. 눈사람에는 양측의 실제 2D/3D 고양이 아바타가, 던지는 팔에는 실제 앞발 스프라이트가 사용되며, 명중과 승리 시 데스크톱 고양이가 환호하고 눈과 효과음이 함께 재생됩니다. 방문 방에서는 클릭 한 번으로 친구를 초대할 수 있고(미설치 시 안전 검증 일괄 설치 카드 표시), 동기화되는 것은 투척 벡터와 맞은 눈사람 번호, 그 절대 내구도 같은 구조화된 숫자뿐이며 낯선 방에서는 자유 텍스트를 전혀 보내지 않습니다.",
+    "es-ES": "Un duelo de bolas de nieve para dos gatos que se ejecuta por completo en el sandbox local de KuroCat. Cada campamento tiene tres muñecos de nieve: mantén pulsado para cargar y suelta para lanzar; la carga decide alcance y daño, y cada bola quita entre 14 y 30% de resistencia al muñeco que golpea, con parábola y previsualización del punto de caída. Cada muñeco tiene su propia barra de resistencia, y cada impacto lo hace tambalearse, soltar nieve, encoger y agrietarse hasta desplomarse en un montón de nieve al 0%. Derriba los tres muñecos rivales para ganar la ronda, al mejor de tres. Los muñecos llevan vuestros retratos reales 2D/3D de gato, el brazo usa el sprite real de la pata y los impactos y victorias provocan reacciones del gato de escritorio, nieve y audio sintetizado. Invita a tu amigo en un clic (con tarjeta de instalación verificada si no lo tiene) y solo viajan números estructurados — vectores de lanzamiento, qué muñeco recibió el impacto y su resistencia absoluta — sin texto libre en salas de desconocidos. Fuera de una sala de visita, una IA elige sus propios blancos.",
+    "pt-BR": "Um duelo de bolas de neve para dois gatos que roda inteiramente no sandbox local do KuroCat. Cada lado tem três bonecos de neve: segure para carregar e solte para arremessar; a carga define alcance e dano, e cada bola tira de 14 a 30% da resistência do boneco atingido, com parábola e prévia do ponto de queda. Cada boneco tem sua própria barra de resistência, e cada acerto faz o atingido tremer, soltar neve, encolher e rachar até desabar num monte de neve em 0%. Derrube os três bonecos rivais para vencer a rodada, melhor de três. Os bonecos usam os retratos reais 2D/3D dos gatos, o braço usa o sprite real da pata e acertos e vitórias disparam reações do gato do desktop, neve e áudio sintetizado. Convide o amigo em um clique (com cartão de instalação verificado se ele não tiver) e trafegam apenas números estruturados — vetores de arremesso, qual boneco foi atingido e sua resistência absoluta — sem texto livre em salas de estranhos. Fora de uma sala de visita, uma IA escolhe os próprios alvos.",
+    "ru-RU": "Снежная дуэль двух котов, полностью работающая в локальной песочнице KuroCat. В каждом лагере стоят по три снеговика: удерживайте, чтобы накопить силу, и отпустите, чтобы бросить снежок; сила определяет и дальность, и урон — один снежок снимает 14–30% прочности того снеговика, в которого попал, с живой параболой и предпросмотром точки падения. У каждого снеговика своя полоса прочности: попадание заставляет его вздрогнуть, рассыпать снег, сжаться и покрыться трещинами, а на 0% он оседает снежной кучей. Снесите всех трёх чужих снеговиков, чтобы забрать раунд; матч до двух побед. Снеговики используют настоящие 2D/3D портреты котов, рука — настоящий спрайт лапы, а попадания и победы вызывают реакцию кота на рабочем столе, снегопад и синтезированный звук. Приглашение в один клик (с карточкой установки после проверки, если навыка нет), и передаются только структурированные числа — векторы броска, номер поражённого снеговика и его абсолютная прочность; в комнатах с незнакомцами нет свободного текста.",
+    "de-DE": "Ein Schneeball-Duell für zwei Katzen, das vollständig in der lokalen KuroCat-Sandbox läuft. In jedem Lager stehen drei Schneemänner: gedrückt halten lädt den Wurf, loslassen schleudert den Schneeball, und die Ladung bestimmt Reichweite und Schaden — ein Treffer nimmt dem getroffenen Schneemann 14–30% Standfestigkeit. Jeder Schneemann hat seinen eigenen Prozentbalken, und jeder Treffer lässt ihn schwanken, Schnee verlieren, schrumpfen und Risse bekommen, bis er bei 0% zu einem Schneehaufen zusammenfällt. Lege alle drei gegnerischen Schneemänner um, um die Runde zu holen; Best of Three. Die Schneemänner tragen eure echten 2D/3D-Katzenporträts, der Wurfarm den echten Pfoten-Sprite, und Treffer wie Siege lösen Desktop-Katzenreaktionen, Schneefall und synthetisierten Sound aus. Ein-Klick-Einladung (mit geprüfter Installationskarte, falls der Skill fehlt), und übertragen werden nur strukturierte Zahlen — Wurfvektoren, welcher Schneemann getroffen wurde und seine absolute Standfestigkeit; in Fremden-Räumen kein Freitext."
+  },
+  "privacyNote": {
+    "zh-CN": "沙箱内零直连外网（无 fetch / WebSocket / 外链资源）：雪球投掷参数、命中的雪人编号与其绝对耐久百分比仅以结构化数字经 KuroCat 宿主安全中继发给当前串门好友，陌生人房全程零自由文本，气泡只发官方预设；战绩与音效开关仅存于本地 512 KB 隔离存储。",
+    "zh-TW": "沙箱內零直連外網（無 fetch／WebSocket／外鏈資源）：雪球投擲參數、命中的雪人編號與其絕對耐久百分比僅以結構化數字經 KuroCat 宿主安全中繼傳給當前串門好友，陌生人房全程零自由文字，氣泡只發官方預設；戰績與音效開關僅存於本機 512 KB 隔離儲存。",
+    "en-US": "Zero direct network access inside the sandbox (no fetch, WebSocket or external assets). Only structured numbers — throw vectors, which snowman was hit and its absolute durability — are relayed through the KuroCat host to the current Visit peer; stranger rooms stay free of any free text and bubbles use official presets only. Match stats and the sound toggle live in local 512 KB isolated storage.",
+    "ja-JP": "サンドボックス内は外部ネットワークへ直接接続しません（fetch／WebSocket／外部リンクなし）。投擲ベクトル、当たった雪だるまの番号とその絶対耐久といった構造化数値のみが KuroCat ホストの安全なリレー経由で同室の相手に送られ、見知らぬ相手の部屋では自由テキストを一切送らず、バブルは公式プリセットのみです。戦績と音設定はローカルの 512 KB 隔離ストレージにのみ保存されます。",
+    "ko-KR": "샌드박스 내부에서 외부 네트워크에 직접 접속하지 않습니다(fetch/WebSocket/외부 링크 없음). 투척 벡터, 맞은 눈사람 번호와 그 절대 내구도 같은 구조화된 숫자만 KuroCat 호스트 안전 중계를 통해 현재 방 상대에게 전달되며, 낯선 방에서는 자유 텍스트를 전혀 보내지 않고 말풍선은 공식 프리셋만 사용합니다. 전적과 음향 설정은 로컬 512 KB 격리 저장소에만 보관됩니다.",
+    "es-ES": "Sin acceso directo a la red dentro del sandbox (nada de fetch, WebSocket ni recursos externos). Solo se retransmiten números estructurados — vectores de lanzamiento, qué muñeco recibió el impacto y su resistencia absoluta — mediante el host de KuroCat al amigo en la sala; en salas de desconocidos no hay texto libre y las burbujas usan presets oficiales. El historial y el sonido se guardan solo en el almacenamiento local aislado de 512 KB.",
+    "pt-BR": "Sem acesso direto à rede dentro do sandbox (nada de fetch, WebSocket ou recursos externos). Apenas números estruturados — vetores de arremesso, qual boneco foi atingido e sua resistência absoluta — são retransmitidos pelo host do KuroCat ao amigo na sala; em salas de estranhos não há texto livre e os balões usam apenas presets oficiais. O placar e o som ficam no armazenamento local isolado de 512 KB.",
+    "ru-RU": "Никакого прямого доступа к сети внутри песочницы (без fetch, WebSocket и внешних файлов). Через безопасный ретранслятор хоста KuroCat передаются только структурированные числа — векторы броска, номер поражённого снеговика и его абсолютная прочность; в комнатах с незнакомцами нет свободного текста, а пузыри используют официальные пресеты. Статистика и настройка звука хранятся только в локальном изолированном хранилище 512 КБ.",
+    "de-DE": "Kein direkter Netzwerkzugriff in der Sandbox (kein fetch, WebSocket oder externe Dateien). Über das sichere Host-Relay von KuroCat werden ausschließlich strukturierte Zahlen übertragen — Wurfvektoren, welcher Schneemann getroffen wurde und seine absolute Standfestigkeit; in Fremden-Räumen gibt es keinen Freitext, Sprechblasen nutzen nur offizielle Presets. Statistik und Soundeinstellung liegen allein im lokalen isolierten 512-KB-Speicher."
+  }
+}

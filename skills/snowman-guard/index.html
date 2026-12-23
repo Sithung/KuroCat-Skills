@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>雪境双猫·雪人保卫战 · Snowfield Snowman Guard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="sg-app" class="sg-app">
+      <header class="sg-bar">
+        <div class="sg-bar-l">
+          <span class="sg-logo" aria-hidden="true">❄️</span>
+          <span class="sg-title">雪人保卫战</span>
+          <span id="sg-live" class="sg-live solo">🐾 单人练手</span>
+        </div>
+        <div class="sg-bar-r">
+          <span id="sg-score" class="sg-score" title="本场比分（先胜两局者赢下整场）">你 0 : 0 对手</span>
+          <button type="button" id="sg-btn-invite" class="sg-btn mini" disabled title="请先进入串门房间再邀请好友">🎿 邀请</button>
+          <button type="button" id="sg-btn-solo" class="sg-btn mini hide" title="退出联机并切回单人练手">🐾 单人</button>
+          <button type="button" id="sg-btn-mute" class="sg-btn icon" title="开关音效">🔊</button>
+        </div>
+      </header>
+
+      <section id="sg-invite" class="sg-invite hide" role="status">
+        <span id="sg-invite-txt" class="sg-invite-txt">🎿 好友邀请你来一场雪球大战！</span>
+        <div class="sg-invite-acts">
+          <button type="button" id="sg-invite-accept" class="sg-btn ok">接受</button>
+          <button type="button" id="sg-invite-decline" class="sg-btn">婉拒</button>
+        </div>
+      </section>
+
+      <main id="sg-stage" class="sg-stage">
+        <canvas id="sg-canvas" class="sg-canvas" aria-label="雪仗战场"></canvas>
+        <div id="sg-banner" class="sg-banner hide">
+          <div class="sg-banner-card">
+            <div id="sg-banner-title" class="sg-banner-title">砸塌雪人！</div>
+            <div id="sg-banner-sub" class="sg-banner-sub">再来一局暖暖爪子</div>
+            <div class="sg-banner-acts">
+              <button type="button" id="sg-banner-btn" class="sg-btn ok">再来一局</button>
+              <button type="button" id="sg-banner-solo" class="sg-btn hide">单人练手</button>
+            </div>
+          </div>
+        </div>
+        <div id="sg-toast" class="sg-toast hide" aria-live="polite"></div>
+      </main>
+
+      <section class="sg-ctrl">
+        <div class="sg-power">
+          <div class="sg-power-top">
+            <span class="sg-power-label">力度</span>
+            <b id="sg-power-val" class="sg-power-val">0%</b>
+            <span id="sg-power-hint" class="sg-power-hint">按住蓄力</span>
+          </div>
+          <div class="sg-power-track" aria-hidden="true">
+            <div id="sg-power-fill" class="sg-power-fill"></div>
+          </div>
+        </div>
+        <div class="sg-dmg">
+          <div class="sg-dmg-top">
+            <span class="sg-dmg-label">雪球伤害</span>
+            <b id="sg-dmg-val" class="sg-dmg-val">14–30%</b>
+          </div>
+          <div class="sg-dmg-track" aria-hidden="true">
+            <div id="sg-dmg-fill" class="sg-dmg-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="sg-foot">
+        <span id="sg-hint" class="sg-hint">按住画面蓄力、松开投掷；每球砸掉被砸中那只雪人 14%–30% 耐久，把对方三个雪人全砸到 0% 就赢下本局</span>
+        <button type="button" id="sg-btn-emote" class="sg-btn tiny" title="发一句猫语">💬 猫语</button>
+        <button type="button" id="sg-btn-friend" class="sg-btn tiny hide" title="向对方发起好友申请">🤝 加好友</button>
+      </footer>
+
+      <div id="sg-emotes" class="sg-emotes hide" role="dialog" aria-label="猫语快捷气泡">
+        <div id="sg-emote-list" class="sg-emote-list"></div>
+        <div id="sg-emote-custom" class="sg-emote-custom hide">
+          <input id="sg-emote-input" class="sg-input" type="text" maxlength="80" placeholder="说点什么喵…" />
+          <button type="button" id="sg-emote-send" class="sg-btn tiny ok">发送</button>
+        </div>
+        <div id="sg-emote-lock" class="sg-emote-lock">陌生人房间仅可发送官方预设猫语</div>
+      </div>
+    </div>
+    <script src="./skill.js"></script>
+  </body>
+</html>
