@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Cat Loaf Tetris">
+  <defs>
+    <linearGradient id="ctt-bg" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFD48E"/>
+      <stop offset="0.52" stop-color="#F5B86D"/>
+      <stop offset="1" stop-color="#E39747"/>
+    </linearGradient>
+    <radialGradient id="ctt-sun" cx="0.22" cy="0.14" r="0.65">
+      <stop offset="0" stop-color="#FFF6DA" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#FFF6DA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ctt-well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE2E8"/>
+      <stop offset="0.55" stop-color="#FAC2CE"/>
+      <stop offset="1" stop-color="#F1A0B2"/>
+    </linearGradient>
+    <linearGradient id="ctt-kuro" x1="0.18" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#383E4D"/>
+      <stop offset="0.48" stop-color="#1E202A"/>
+      <stop offset="1" stop-color="#11131A"/>
+    </linearGradient>
+    <linearGradient id="ctt-rag" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="0.6" stop-color="#F9EFE1"/>
+      <stop offset="1" stop-color="#EAD4BC"/>
+    </linearGradient>
+    <linearGradient id="ctt-ginger" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FBC27A"/>
+      <stop offset="0.55" stop-color="#F29E52"/>
+      <stop offset="1" stop-color="#DA7E34"/>
+    </linearGradient>
+    <clipPath id="ctt-well-clip">
+      <rect x="21.5" y="15.5" width="85" height="97" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm sunlit rounded square frame -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#ctt-bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#ctt-sun)"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="none" stroke="#FFEBC6" stroke-opacity="0.58" stroke-width="2"/>
+
+  <!-- Soft well drop shadow -->
+  <rect x="19" y="17.5" width="90" height="101" rx="16.5" fill="#B56623" opacity="0.26"/>
+
+  <!-- Pastel strawberry-pink Tetris well -->
+  <rect x="19" y="13.5" width="90" height="101" rx="16.5" fill="url(#ctt-well)" stroke="#DB6E72" stroke-width="4"/>
+
+  <!-- Clipped subtle Tetris grid & ghost slot inside well -->
+  <g clip-path="url(#ctt-well-clip)">
+    <!-- Soft pastel well grid lines (3 cols x 4 rows visual rhythm) -->
+    <g stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.4">
+      <line x1="50" y1="16" x2="50" y2="112"/>
+      <line x1="77" y1="16" x2="77" y2="112"/>
+      <line x1="22" y1="39" x2="106" y2="39"/>
+      <line x1="22" y1="63" x2="106" y2="63"/>
+      <line x1="22" y1="87" x2="106" y2="87"/>
+    </g>
+
+    <!-- Soft inner cream stitch frame -->
+    <rect x="24" y="18" width="80" height="92" rx="11.5" fill="none" stroke="#FFF7F8" stroke-width="1.5" stroke-dasharray="4.5 4.5" opacity="0.72"/>
+
+    <!-- Dashed ghost target guide in right slot awaiting falling KuroCat -->
+    <rect x="79.5" y="64.5" width="23.5" height="44.5" rx="10.5" fill="#FFF7FA" fill-opacity="0.30" stroke="#FFFFFF" stroke-width="1.8" stroke-dasharray="4 3.5" opacity="0.88"/>
+
+    <!-- Contact shadows under stacked bottom cats -->
+    <ellipse cx="50" cy="109" rx="25" ry="4.5" fill="#C45661" opacity="0.28"/>
+    <ellipse cx="50" cy="85.5" rx="24" ry="4" fill="#C45661" opacity="0.24"/>
+
+    <!-- Bottom Cat Block 1: Snuggled Pearl-Cream Ragdoll (horizontal 2-cell loaf, bottom-left) -->
+    <g id="ctt-cat-ragdoll">
+      <!-- Fluffy taupe tail curled on right end -->
+      <path d="M71 97 C76.5 94.5 77 88 73 85.5" fill="none" stroke="#8C6B5B" stroke-width="6.5" stroke-linecap="round"/>
+      <!-- Seal-point ears -->
+      <path d="M29 90 L27.5 80.5 Q27.8 78.6 30.2 79.8 L36.5 85 Z" fill="#8C6B5B" stroke="#6E5245" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M47 90 L48.5 80.5 Q48.2 78.6 45.8 79.8 L39.5 85 Z" fill="#8C6B5B" stroke="#6E5245" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M30.2 87.8 L29.7 82.6 L34.2 85.6 Z" fill="#F0B1BC"/>
+      <path d="M45.8 87.8 L46.3 82.6 L41.8 85.6 Z" fill="#F0B1BC"/>
+      <!-- Plump horizontal cream loaf body -->
+      <rect x="25.5" y="84.5" width="49" height="24" rx="11.5" fill="url(#ctt-rag)" stroke="#7B5D4E" stroke-width="1.9"/>
+      <!-- Ragdoll taupe cheek points -->
+      <ellipse cx="32.5" cy="96" rx="5.2" ry="4.2" fill="#CFAF98" opacity="0.58"/>
+      <ellipse cx="43.5" cy="96" rx="5.2" ry="4.2" fill="#CFAF98" opacity="0.58"/>
+      <!-- Sapphire eyes (#3693F6) -->
+      <ellipse cx="33.6" cy="96" rx="3.1" ry="3.4" fill="#3693F6"/>
+      <ellipse cx="42.4" cy="96" rx="3.1" ry="3.4" fill="#3693F6"/>
+      <ellipse cx="33.5" cy="96.1" rx="1.5" ry="2.2" fill="#17469C"/>
+      <ellipse cx="42.3" cy="96.1" rx="1.5" ry="2.2" fill="#17469C"/>
+      <circle cx="32.6" cy="94.8" r="1.15" fill="#FFFFFF"/>
+      <circle cx="41.4" cy="94.8" r="1.15" fill="#FFFFFF"/>
+      <!-- Blush, nose & :3 smile -->
+      <ellipse cx="29.4" cy="99.6" rx="2.1" ry="1.2" fill="#F494A8" opacity="0.55"/>
+      <ellipse cx="46.6" cy="99.6" rx="2.1" ry="1.2" fill="#F494A8" opacity="0.55"/>
+      <path d="M36.8 98.8 Q38 98 39.2 98.8 L38 100.3 Z" fill="#EC6E80"/>
+      <path d="M35.6 101.2 Q36.8 102.6 38 101.2 Q39.2 102.6 40.4 101.2" fill="none" stroke="#78584A" stroke-width="1.35" stroke-linecap="round"/>
+      <!-- Tucked pearl paws -->
+      <ellipse cx="33.5" cy="107.2" rx="3.6" ry="2.4" fill="#FFFDF9" stroke="#CBB19E" stroke-width="1.1"/>
+      <ellipse cx="42.5" cy="107.2" rx="3.6" ry="2.4" fill="#FFFDF9" stroke="#CBB19E" stroke-width="1.1"/>
+    </g>
+
+    <!-- Bottom Cat Block 2: Snuggled Tangerine Ginger Cat (horizontal 2-cell loaf stacked right above Ragdoll) -->
+    <g id="ctt-cat-ginger">
+      <!-- Ginger tabby tail curling left -->
+      <path d="M29 73 C23.5 70.5 23.5 64 27.5 61.5" fill="none" stroke="#C96A22" stroke-width="6.2" stroke-linecap="round"/>
+      <!-- Pointed ginger ears -->
+      <path d="M51 64.5 L49.5 55.2 Q49.8 53.3 52.2 54.6 L58.5 59.8 Z" fill="#E8914A" stroke="#6B4326" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M69 64.5 L70.5 55.2 Q70.2 53.3 67.8 54.6 L61.5 59.8 Z" fill="#E8914A" stroke="#6B4326" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M52.2 62.5 L51.6 57.4 L56.2 60.4 Z" fill="#F8C2AE"/>
+      <path d="M67.8 62.5 L68.4 57.4 L63.8 60.4 Z" fill="#F8C2AE"/>
+      <!-- Plump ginger loaf body -->
+      <rect x="25.5" y="59.5" width="49" height="24" rx="11.5" fill="url(#ctt-ginger)" stroke="#6B4326" stroke-width="1.9"/>
+      <!-- Warm tabby back stripes -->
+      <path d="M35 61.5 Q37 66 35 70.5 M42 61.5 Q44 66 42 70.5" fill="none" stroke="#C96A22" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+      <!-- Tiny tangerine + green leaf on head! -->
+      <ellipse cx="60" cy="57.2" rx="4.2" ry="3.3" fill="#FF962E" stroke="#A64B12" stroke-width="1.1"/>
+      <ellipse cx="62.2" cy="54.2" rx="2.4" ry="1.2" transform="rotate(-24 62.2 54.2)" fill="#58BD4C"/>
+      <!-- Bright emerald-gold eyes -->
+      <ellipse cx="55.6" cy="70.8" rx="3.0" ry="3.3" fill="#7AC746"/>
+      <ellipse cx="64.4" cy="70.8" rx="3.0" ry="3.3" fill="#7AC746"/>
+      <ellipse cx="55.6" cy="70.9" rx="1.5" ry="2.1" fill="#2A1D14"/>
+      <ellipse cx="64.4" cy="70.9" rx="1.5" ry="2.1" fill="#2A1D14"/>
+      <circle cx="54.6" cy="69.6" r="1.1" fill="#FFFFFF"/>
+      <circle cx="63.4" cy="69.6" r="1.1" fill="#FFFFFF"/>
+      <!-- Rosy blush, nose & :3 smile -->
+      <ellipse cx="51.4" cy="74.2" rx="2.0" ry="1.15" fill="#F68978" opacity="0.58"/>
+      <ellipse cx="68.6" cy="74.2" rx="2.0" ry="1.15" fill="#F68978" opacity="0.58"/>
+      <path d="M58.8 73.6 Q60 72.8 61.2 73.6 L60 75.1 Z" fill="#E86F6F"/>
+      <path d="M57.6 76 Q58.8 77.4 60 76 Q61.2 77.4 62.4 76" fill="none" stroke="#6B4326" stroke-width="1.35" stroke-linecap="round"/>
+      <!-- Cozy red knitted scarf accent at chin -->
+      <rect x="52.5" y="79" width="15" height="3.6" rx="1.8" fill="#D43036"/>
+    </g>
+
+    <!-- Falling Vertical Sleek Black KuroCat (I-Piece dropping cleanly into right slot!) -->
+    <g id="ctt-cat-kuro-falling">
+      <!-- Crisp pastel falling speed wisps above KuroCat -->
+      <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.88">
+        <line x1="84" y1="18.5" x2="84" y2="23.5" stroke-width="2.2"/>
+        <line x1="91.2" y1="16.5" x2="91.2" y2="22.5" stroke-width="2.4"/>
+        <line x1="98.5" y1="18.5" x2="98.5" y2="23.5" stroke-width="2.2"/>
+      </g>
+
+      <!-- Subtle floating lift shadow -->
+      <rect x="78.5" y="30" width="25" height="45" rx="12" fill="#9E4250" opacity="0.22"/>
+
+      <!-- Sleek black tail curling playfully at bottom of vertical I-cat -->
+      <path d="M84 69 C78 73.5 83.5 79.5 92.5 77.5" fill="none" stroke="#15171F" stroke-width="5.6" stroke-linecap="round"/>
+
+      <!-- Pointed KuroCat ears -->
+      <path d="M81 36 L79.5 24.5 Q79.8 22.3 82.4 23.6 L89 29.8 Z" fill="url(#ctt-kuro)" stroke="#0D0E14" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M101.5 36 L103 24.5 Q102.7 22.3 100.1 23.6 L93.5 29.8 Z" fill="url(#ctt-kuro)" stroke="#0D0E14" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M82.4 33 L81.8 27 L87 30.8 Z" fill="#5A4052"/>
+      <path d="M100.1 33 L100.7 27 L95.5 30.8 Z" fill="#5A4052"/>
+
+      <!-- Vertical sleek velvety black I-cat body -->
+      <rect x="78.8" y="28.2" width="25" height="45.5" rx="12.2" fill="url(#ctt-kuro)" stroke="#0D0E14" stroke-width="2"/>
+      <!-- Soft velvety fur top sheen -->
+      <ellipse cx="91.3" cy="33" rx="6.5" ry="2.2" fill="#5E6982" opacity="0.30"/>
+
+      <!-- Iconic glowing chartreuse-yellow KuroCat eyes (#D4F044) -->
+      <ellipse cx="86.5" cy="41.2" rx="3.45" ry="3.75" fill="#D4F044"/>
+      <ellipse cx="96.1" cy="41.2" rx="3.45" ry="3.75" fill="#D4F044"/>
+      <ellipse cx="86.8" cy="41.5" rx="1.5" ry="2.45" fill="#12141B"/>
+      <ellipse cx="96.4" cy="41.5" rx="1.5" ry="2.45" fill="#12141B"/>
+      <circle cx="85.6" cy="39.8" r="1.25" fill="#FFFFFF"/>
+      <circle cx="95.2" cy="39.8" r="1.25" fill="#FFFFFF"/>
+      <circle cx="87.6" cy="42.8" r="0.6" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="97.2" cy="42.8" r="0.6" fill="#FFFFFF" opacity="0.88"/>
+
+      <!-- Rosy blush, tiny nose & :3 smile -->
+      <ellipse cx="82.2" cy="45.4" rx="2.1" ry="1.2" fill="#F48AA4" opacity="0.38"/>
+      <ellipse cx="100.4" cy="45.4" rx="2.1" ry="1.2" fill="#F48AA4" opacity="0.38"/>
+      <path d="M90 44.6 Q91.3 43.7 92.6 44.6 L91.3 46.2 Z" fill="#F496AD"/>
+      <path d="M88.8 47.2 Q90.05 48.7 91.3 47.2 Q92.55 48.7 93.8 47.2" fill="none" stroke="#C4CCE0" stroke-width="1.35" stroke-linecap="round"/>
+
+      <!-- Snug tucked front paws + tiny hind toe beans on vertical noodle body -->
+      <ellipse cx="86.3" cy="54.2" rx="3.6" ry="2.5" fill="#2A2F3D" stroke="#454E63" stroke-width="1.1"/>
+      <ellipse cx="96.3" cy="54.2" rx="3.6" ry="2.5" fill="#2A2F3D" stroke="#454E63" stroke-width="1.1"/>
+      <ellipse cx="86.5" cy="67.5" rx="3.2" ry="2.4" fill="#2A2F3D" stroke="#454E63" stroke-width="1"/>
+      <ellipse cx="96.1" cy="67.5" rx="3.2" ry="2.4" fill="#2A2F3D" stroke="#454E63" stroke-width="1"/>
+      <circle cx="86.5" cy="67.5" r="1.1" fill="#F29EB0" opacity="0.8"/>
+      <circle cx="96.1" cy="67.5" r="1.1" fill="#F29EB0" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- Jewel-like sparkle star accents -->
+  <g id="ctt-sparkles">
+    <circle cx="34" cy="31" r="9.5" fill="#FFF7CC" opacity="0.52"/>
+    <path d="M34 22.2 Q35.1 29.4 42.8 31 Q35.1 32.6 34 39.8 Q32.9 32.6 25.2 31 Q32.9 29.4 34 22.2 Z" fill="#FFFDF5" stroke="#E99F38" stroke-width="1.25" stroke-linejoin="round"/>
+    <circle cx="43.5" cy="41" r="2.2" fill="#FFFDF5"/>
+    <circle cx="111.5" cy="24" r="2.6" fill="#FFFDF5"/>
+    <path d="M112 34 Q112.7 37.8 116.5 38.5 Q112.7 39.2 112 43 Q111.3 39.2 107.5 38.5 Q111.3 37.8 112 34 Z" fill="#FFFDF5" stroke="#E59835" stroke-width="0.9" stroke-linejoin="round"/>
+  </g>
+</svg>

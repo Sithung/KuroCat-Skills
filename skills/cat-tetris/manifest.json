@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "cat-tetris",
+  "code": "KCS-CAT-TETRIS",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "minClientVersion": "5.2.5",
+  "author": "谦一",
+  "authorUrl": "https://github.com/qianyiai",
+  "license": "MIT",
+  "official": true,
+  "featured": true,
+  "category": "game",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "offlineOnly": true,
+  "permissions": [
+    "storage.local",
+    "pet.meta",
+    "pet.react"
+  ],
+  "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-tetris",
+  "window": {
+    "mode": "panel",
+    "width": 780,
+    "height": 680,
+    "resizable": true,
+    "minWidth": 560,
+    "minHeight": 540
+  },
+  "name": {
+    "zh-CN": "俄罗斯方猫",
+    "zh-TW": "俄羅斯方貓",
+    "en-US": "Cat Loaf Tetris",
+    "ja-JP": "ねこテトリス",
+    "ko-KR": "고양이 테트리스",
+    "es-ES": "Tetris de Gatos",
+    "pt-BR": "Tetris de Gatos",
+    "ru-RU": "Кото-Тетрис",
+    "de-DE": "Katzen-Tetris"
+  },
+  "tagline": {
+    "zh-CN": "把 22 只软绵绵的黑猫与皮肤广场猫咪叠进暖阳猫窝，整行消除、存活秒变活体小猫团，满屏治愈真猫叫",
+    "zh-TW": "把 22 隻軟綿綿的黑貓與皮膚廣場貓咪疊進暖陽貓窩，整行消除、存活秒變活體小貓團，滿屏治癒真貓叫",
+    "en-US": "Stack 22 squishy KuroCat & Skin Plaza cats in a sunlit well—cleared rows re-loaf survivors into living mini-cats with real purrs",
+    "ja-JP": "22匹のもちもちKuroCat＆スキンプラザ猫を積む癒やしテトリス！消しても残った猫が可愛いミニ猫に変身＆本物の鳴き声付き",
+    "ko-KR": "22마리 말랑한 KuroCat & 스킨 광장 고양이 테트리스! 줄이 지워져도 남은 조각이 살아있는 아기 고양이로 변신해요",
+    "es-ES": "Apila 22 gatos esponjosos de KuroCat y la Plaza de Skins: al limpiar filas, los supervivientes se transforman en adorables minigatos vivos",
+    "pt-BR": "Empilhe 22 gatinhos macios do KuroCat e da Praça de Skins: ao limpar linhas, cada pedaço restante vira um mini-gato vivo e fofo",
+    "ru-RU": "Складывайте 22 пушистых котиков из KuroCat и Площади скинов: при сгорании линий уцелевшие кусочки превращаются в живых мини-котиков",
+    "de-DE": "Staple 22 flauschige KuroCat- & Skin-Plaza-Katzen: Nach Zeilen-Clears kuscheln sich übrige Teile als niedliche Mini-Katzen weiter"
+  },
+  "description": {
+    "zh-CN": "一款超治愈的软体「俄罗斯方猫」游戏！收录来自 KuroCat 官方与皮肤广场的 22 只精选人气猫咪（经典黄绿眼小黑猫、蓝宝石布偶、优雅Tom叔、小橘猫、青瓷蓝小巫师、冰雪公主等），化身 7 种经典方块从天而降。最特别的「活体分身重塑」机制让部分消行时，留在棋盘上的猫咪不会变成残缺方块，而是当场缩团变成同款皮肤、耳朵配饰齐全的迷你活体小猫！内置完整现代俄罗斯方块手感（SRS 踢墙旋转、暂存猫窝 Hold、下三只预览、幽灵落点虚影、硬降缓冲、连击升调与四消 MEOWTRIS），全套采用真实 CC0 录音室猫叫与治愈呼噜音效，并联动桌面小猫为你欢呼打气。100% 本地离线运行，最高分与连击记录安全保存在隔离存储中。",
+    "zh-TW": "一款超治癒的軟體「俄羅斯方貓」遊戲！收錄來自 KuroCat 官方與皮膚廣場的 22 隻精選人氣貓咪（經典黃綠眼小黑貓、藍寶石布偶、優雅Tom叔、小橘貓、青瓷藍小巫師、冰雪公主等），化身 7 種經典方塊從天而降。最特別的「活體分身重塑」機制讓部分消行時，留在棋盤上的貓咪不會變成殘缺方塊，而是當場縮團變成同款皮膚、耳朵配飾齊全的迷你活體小貓！內建完整現代俄羅斯方塊手感（SRS 踢牆旋轉、暫存貓窩 Hold、下三隻預覽、幽靈落點虛影、硬降緩衝、連擊升調與四消 MEOWTRIS），全套採用真實 CC0 錄音室貓叫與治癒呼嚕音效，並聯動桌面小貓為你歡呼打氣。100% 本機離線運行，最高分與連擊紀錄安全儲存在隔離儲存中。",
+    "en-US": "An irresistibly cozy soft-body cat Tetris starring 22 curated KuroCat official breeds and Skin Plaza favorites—from the iconic chartreuse-eyed KuroCat and sapphire-eyed Ragdoll to Gentleman Tom, Tangerine Ginger, and Celadon Wizard—falling as all 7 classic tetromino shapes. Thanks to dynamic alive re-loafing, whenever a partial line clear splits a locked cat, every surviving piece instantly curls into a complete, upright, adorable mini-cat of the same skin (with ears, face, and accessories intact—never a headless block!). Features crisp modern Tetris controls (SRS wall kicks, Hold basket, Next queue, soft ghost guide, cushioned hard drops, combo pitch-climbing chords, and 4-line MEOWTRIS fanfares), 8 studio-clean real CC0 cat vocal & purr samples, and live desktop pet reactions—100% offline with isolated local high-score storage.",
+    "ja-JP": "KuroCat 公式＆スキンプラザ厳選の 22 匹の猫たち（定番の黒猫やサファイア瞳のラグドール、紳士トム、みかん茶トラなど）が 7 種のテトリミノになって降ってくる癒やし系テトリスです。ライン消去で分断されても、残ったピースは同じスキンのまま耳や表情・アクセサリーまで揃った可愛いミニ猫へと瞬時に変身！SRS ウォールキック、ホールド猫かご、ネクスト予告、ゴーストガイド、コンボ昇調＆4ライン消しの MEOWTRIS ファンファーレを搭載。本物の CC0 猫ボイス＆ゴロゴロ音とデスクトップ愛猫の連動リアクション付きで、100% オフライン動作します。",
+    "ko-KR": "KuroCat 공식 고양이와 스킨 광장 인기 고양이 22마리(클래식 까만 고양이, 사파이어 눈 랙돌, 젠틀맨 톰, 귤 치즈냥 등)가 7가지 클래식 테트로미노 블록으로 내려오는 힐링 테트리스입니다. 줄이 지워져 블록이 나뉘더라도 남은 조각이 머리 없는 블록이 되지 않고, 같은 스킨과 귀·표정·액세서리를 그대로 간직한 살아있는 아기 고양이로 즉시 변신합니다! SRS 월킥 회전, 홀드 바구니, 다음 미리보기, 고스트 가이드, 콤보 음계 상승 및 4줄 MEOWTRIS 팡파르, 실제 CC0 스튜디오 고양이 울음소리·골골송과 데스크톱 펫 리액션까지 100% 오프라인으로 즐길 수 있습니다.",
+    "es-ES": "Un acogedor Tetris de gatitos blanditos con 22 gatos oficiales de KuroCat y favoritos de la Plaza de Skins —desde el clásico gato negro KuroCat y el Ragdoll de ojos zafiro hasta el Señor Tom y el Gato Mandarina— cayendo en las 7 formas clásicas. Con su sistema dinámico de transformación viva, cuando una fila borra parte de un gato, las celdas restantes se acurrucan al instante en adorables minigatos completos del mismo estilo, nunca en bloques sin cabeza. Incluye giros SRS con wall-kick, cesta Hold, vista previa, sombra guía, combos musicales y MEOWTRIS de 4 filas con grabaciones reales CC0 de maullidos y ronroneos, 100% sin conexión.",
+    "pt-BR": "Um Tetris super acolhedor com 22 gatos oficiais do KuroCat e favoritos da Praça de Skins —incluindo o clássico gato preto KuroCat, Ragdoll de olhos safira, Gentleman Tom e Gatinho Tangerina— caindo nas 7 formas clássicas. Graças ao sistema vivo de remodelagem, quando uma linha elimina parte de um gato, as peças restantes se transformam na hora em mini-gatos completos e fofinhos da mesma skin, com orelhinhas e acessórios intactos! Conta com rotação SRS, cesta Hold, fila Next, guia fantasma, combos musicais, MEOWTRIS de 4 linhas, sons reais CC0 de miados e ronronados e reações do seu pet na tela, 100% offline.",
+    "ru-RU": "Уютный кошачий тетрис с 22 официальными котиками KuroCat и любимцами Площади скинов — от классического чёрного кота и рэгдолла с сапфировыми глазами до Джентльмена Тома и рыжика с мандарином. Уникальная механика живой пересборки гарантирует, что при частичном сгорании линий уцелевшие клетки мгновенно сворачиваются в полноценных милых мини-котиков того же скина с ушками и мордочкой! Поддерживает SRS-вращение с отскоком от стен, карман Hold, очередь Next, призрак приземления, музыкальные комбо, MEOWTRIS на 4 линии, настоящие CC0-записи мяуканья и мурлыканья и живые реакции настольного питомца — 100% офлайн.",
+    "de-DE": "Ein herrlich gemütliches Katzen-Tetris mit 22 kuratierten offiziellen KuroCat-Katzen und Lieblingen aus der Skin-Plaza — vom ikonischen schwarzen KuroCat und der Ragdoll bis zu Gentleman Tom und Mandarinen-Kater — in allen 7 klassischen Tetromino-Formen. Dank lebendiger Neu-Formung kuschelt sich jedes nach einem Zeilen-Clear übrig gebliebene Teil sofort als vollständige, aufrechte Mini-Katze im selben Skin zusammen! Mit modernem SRS-Wall-Kick, Hold-Körbchen, Next-Vorschau, Geist-Schatten, Combo-Melodien, 4-Zeilen-MEOWTRIS, echten CC0-Katzenlauten und Live-Reaktionen deiner Desktop-Katze — komplett offline."
+  },
+  "privacyNote": {
+    "zh-CN": "100% 纯本地离线运行：零网络请求，不读取任何外部按键或剪贴板内容，仅在技能隔离存储中保存你的最高分、最高连击、消行统计与音效开关。",
+    "zh-TW": "100% 純本機離線運行：零網路請求，不讀取任何外部按鍵或剪貼簿內容，僅在技能隔離儲存中保存你的最高分、最高連擊、消行統計與音效開關。",
+    "en-US": "100% local & offline: zero network requests, never reads external keystrokes or clipboard data, and only saves your high score, best combo, line stats, and audio preference in isolated skill storage.",
+    "ja-JP": "100% 完全ローカル・オフライン動作：通信ゼロ、外部のキー入力やクリップボードは一切読み取らず、ハイスコア・最大コンボ・消去数・音量設定のみを隔離ストレージに保存します。",
+    "ko-KR": "100% 로컬 오프라인 실행: 네트워크 요청이 전혀 없고 외부 키 입력이나 클립보드를 읽지 않으며, 최고 점수·최대 콤보·라인 기록·소리 설정만 격리 저장소에 보관합니다.",
+    "es-ES": "100% local y sin conexión: cero solicitudes de red, nunca lee teclas externas ni el portapapeles, y solo guarda tu récord, mejor combo, líneas y ajuste de sonido en almacenamiento aislado.",
+    "pt-BR": "100% local e offline: zero requisições de rede, nunca lê teclas externas ou área de transferência e salva apenas seu recorde, melhor combo, estatísticas e ajuste de som no armazenamento isolado.",
+    "ru-RU": "100% локально и офлайн: никаких сетевых запросов, внешний ввод и буфер обмена не читаются — в изолированном хранилище сохраняются только рекорд, лучшее комбо, статистика линий и настройки звука.",
+    "de-DE": "100% lokal & offline: keine Netzwerkzugriffe, kein Mitlesen externer Eingaben oder der Zwischenablage — im isolierten Skill-Speicher werden nur Highscore, beste Combo, Linien-Statistiken und Toneinstellungen gesichert."
+  },
+  "changelog": {
+    "zh-CN": "v1.0.0 首发：22 只官方与皮肤广场精选猫咪、动态活体分身重塑消行、SRS 现代俄罗斯方块手感、真实 CC0 猫叫与呼噜音效，以及桌面小猫联动欢呼。",
+    "en-US": "v1.0.0 Launch: 22 official & Skin Plaza cats, dynamic alive re-loafing line clears, crisp SRS Tetris feel, real CC0 cat vocal & purr audio, and live desktop pet reactions."
+  }
+}

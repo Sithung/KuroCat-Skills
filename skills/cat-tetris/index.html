@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>俄罗斯方猫 · Cat Loaf Tetris</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <canvas id="game-canvas" class="game-canvas" aria-label="Cat Loaf Tetris Board"></canvas>
+
+    <!-- Floating Compact Cozy Top Bar -->
+    <header class="hud-top">
+      <div class="hud-left">
+        <div class="hud-pill title-pill" id="hud-title-pill">
+          <span class="theme-dot" id="hud-theme-dot"></span>
+          <span class="title-emoji" aria-hidden="true">🐱</span>
+          <span class="title-text" id="hud-title-text">俄罗斯方猫</span>
+          <span class="theme-chip" id="hud-theme-chip">草莓猫毯</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <button id="btn-pause" class="hud-icon-btn pause-btn" type="button" title="暂停 / 继续 (P)" aria-pressed="false">
+          <span class="btn-emoji" id="hud-pause-icon" aria-hidden="true">⏸</span>
+          <span class="btn-label" id="lbl-pause">暂停</span>
+        </button>
+        <button id="btn-restart" class="hud-icon-btn" type="button" title="重新开始">
+          <span class="btn-emoji" aria-hidden="true">↺</span>
+          <span class="btn-label" id="lbl-restart">重开</span>
+        </button>
+        <button id="btn-gallery" class="hud-icon-btn gallery-btn" type="button" title="猫咪图鉴 (22)">
+          <span class="btn-emoji" aria-hidden="true">🐱</span>
+          <span class="btn-label" id="lbl-gallery">图鉴</span>
+          <span class="btn-count" id="hud-gallery-count">22</span>
+        </button>
+        <button id="btn-mute" class="hud-icon-btn" type="button" title="开关音效 (M)" aria-pressed="false">
+          <span class="btn-emoji" id="hud-mute-icon" aria-hidden="true">🔊</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Responsive Touch / Compact Mini Arcade Pad -->
+    <div id="touch-pad" class="touch-pad" aria-label="Touch Controls">
+      <div class="touch-group">
+        <button class="touch-btn" id="tbtn-left" data-act="left" type="button" aria-label="向左">◀</button>
+        <button class="touch-btn" id="tbtn-down" data-act="down" type="button" aria-label="软降">▼</button>
+        <button class="touch-btn" id="tbtn-right" data-act="right" type="button" aria-label="向右">▶</button>
+      </div>
+      <div class="touch-group">
+        <button class="touch-btn touch-hold" id="tbtn-hold" data-act="hold" type="button" aria-label="暂存">HOLD</button>
+        <button class="touch-btn touch-rot" id="tbtn-rot" data-act="rotcw" type="button" aria-label="旋转">↻</button>
+        <button class="touch-btn touch-drop" id="tbtn-drop" data-act="harddrop" type="button" aria-label="硬降">⤓</button>
+      </div>
+    </div>
+
+    <!-- Non-Blocking Cozy Pause Floating Card (lets players pet locked cats on the rug!) -->
+    <section id="pause-overlay" class="pause-overlay hidden" role="dialog" aria-modal="false" aria-labelledby="pause-title">
+      <div class="pause-card">
+        <div class="pause-badge" id="pause-badge">⏸</div>
+        <h2 class="pause-title" id="pause-title">猫咪午睡暂停中</h2>
+        <p class="pause-sub" id="pause-sub">趁暂停可以抚摸毯子上的猫猫听呼噜声哦~</p>
+        <div class="pause-actions">
+          <button id="btn-resume" class="btn-primary" type="button">▶ 继续叠猫</button>
+          <button id="btn-pause-restart" class="btn-soft" type="button">↺ 重新开始</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cozy Game Over Summary Overlay -->
+    <section id="gameover-overlay" class="gameover-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="gameover-title">
+      <div class="gameover-card">
+        <div class="gameover-top">
+          <canvas id="gameover-cat-canvas" class="gameover-cat-canvas" width="144" height="144"></canvas>
+          <div class="gameover-heading">
+            <div class="gameover-kicker" id="gameover-kicker">CAT LOAF FULL!</div>
+            <h2 class="gameover-title" id="gameover-title">猫窝满啦，全员团成大猫饼！</h2>
+            <div class="new-best-pill hidden" id="gameover-new-best">🏆 新纪录 NEW BEST!</div>
+          </div>
+        </div>
+
+        <div class="gameover-stats">
+          <div class="go-stat is-score">
+            <span class="go-stat-lbl" id="go-lbl-score">本局得分</span>
+            <span class="go-stat-val" id="go-val-score">0</span>
+          </div>
+          <div class="go-stat">
+            <span class="go-stat-lbl" id="go-lbl-best">历史最高</span>
+            <span class="go-stat-val" id="go-val-best">0</span>
+          </div>
+          <div class="go-stat">
+            <span class="go-stat-lbl" id="go-lbl-lines">消除行数</span>
+            <span class="go-stat-val" id="go-val-lines">0</span>
+          </div>
+          <div class="go-stat">
+            <span class="go-stat-lbl" id="go-lbl-level">达成等级</span>
+            <span class="go-stat-val" id="go-val-level">Lv.1</span>
+          </div>
+          <div class="go-stat">
+            <span class="go-stat-lbl" id="go-lbl-combo">最高连击</span>
+            <span class="go-stat-val" id="go-val-combo">0</span>
+          </div>
+          <div class="go-stat">
+            <span class="go-stat-lbl" id="go-lbl-met">遇见萌猫</span>
+            <span class="go-stat-val" id="go-val-met">2/22</span>
+          </div>
+        </div>
+
+        <div class="gameover-actions">
+          <button id="btn-go-gallery" class="btn-soft" type="button">🐱 猫咪图鉴</button>
+          <button id="btn-go-replay" class="btn-primary" type="button">↺ 再来一局</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 22-Cat Collection Gallery Modal -->
+    <div id="modal-gallery" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="gallery-modal-title">
+      <div class="modal-sheet gallery-sheet">
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <h2 id="gallery-modal-title">KuroCat 猫咪图鉴</h2>
+            <p class="modal-subtitle" id="gallery-modal-sub">2 只官方萌猫 + 皮肤广场 20 位人气猫星人 · 点击试听叫声</p>
+          </div>
+          <button id="btn-close-gallery" class="modal-close-btn" type="button" aria-label="关闭">✕</button>
+        </div>
+        <div class="gallery-filters" id="gallery-filters" role="tablist">
+          <button class="filter-tab active" data-filter="all" type="button" id="tab-filter-all">全部 (22)</button>
+          <button class="filter-tab" data-filter="official" type="button" id="tab-filter-official">官方萌猫 (2)</button>
+          <button class="filter-tab" data-filter="plaza" type="button" id="tab-filter-plaza">皮肤广场 Top 20</button>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./sfx.js"></script>
+  <script src="./cats.js"></script>
+  <script src="./skill.js"></script>
+</body>
+</html>
